@@ -14,7 +14,7 @@ def main() -> None:
             "--server.headless",
             "true",
             "--server.port",
-            "8501",
+            "7860",
         ],
         check=True,
     )
